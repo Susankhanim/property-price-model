@@ -1,0 +1,390 @@
+feature,mean_abs_shap,gain_importance
+interior_area,0.3499331433256891,62802.035119853914
+bathrooms,0.11997785465971705,11443.710755363107
+attr_luxury,0.06363862179490601,2665.0131198093295
+pca_3,0.05518913447012831,1644.5226593613625
+exterior_area,0.046673378406138895,1085.4920029565692
+bedrooms,0.045994908379718986,1270.7573958933353
+pca_2,0.039308152941268694,659.8280528560281
+pca_1,0.03718987764309103,843.3452727794647
+attr_beachside,0.03716115576811973,1083.3312456458807
+attr_sea views,0.036767239347761924,630.136468142271
+"location_Nueva Andalucía, Costa del Sol",0.033178767388679614,789.0544301122427
+property_type_Detached Villa,0.029219454472985715,861.5462346374989
+"location_Marbella, Costa del Sol",0.02776517423620098,652.6950435116887
+"location_The Golden Mile, Costa del Sol",0.026840667449997392,1506.0834630280733
+attr_private pool,0.02540419086365416,469.26498675346375
+property_type_Town House,0.023040731297602087,1132.4334053099155
+pca_5,0.023006311600821786,367.6370645314455
+exterior_area_missing,0.02291961829574653,207.12352389097214
+pca_8,0.022452612156370573,338.1222893297672
+attr_beachfront,0.021909036533322032,515.1614629030228
+attr_good condition,0.02181415437656817,375.22335344552994
+attr_u/f heating climate control,0.02093033392897058,797.6730960309505
+pca_6,0.019494781791039178,287.72255862504244
+attr_cheap,0.01809670678695446,725.1018106937408
+attr_close to sea,0.01580364548432748,297.23631447553635
+attr_country views,0.01524603916167815,224.17491315305233
+pca_7,0.01480988140979546,192.25237615406513
+pca_12,0.014149271046529783,173.7792660444975
+attr_gym,0.014077913643409273,409.0922864675522
+"location_Puerto Banús, Costa del Sol",0.013724685652828961,481.50214559584856
+attr_bargain,0.01307411497716412,263.73403814435005
+attr_electricity utilities,0.012933902215278513,265.3159241974354
+pca_23,0.012072299055326285,180.78779216110706
+property_type_Penthouse,0.011323973713143615,97.67993625998497
+pca_14,0.01117594009123941,278.3975212201476
+pca_22,0.010569662473063623,166.6367935091257
+attr_air conditioning climate control,0.009392164088540284,235.48247450590134
+pca_17,0.009318210800670934,126.7456439435482
+pca_28,0.009176170244959706,149.40673565864563
+pca_29,0.008778139782615607,125.79394007474184
+"location_Benahavís, Costa del Sol",0.008738792179936164,138.7429425418377
+pca_13,0.008488099981120514,146.24467290192842
+pca_30,0.008442389135109078,125.44072702527046
+attr_private garden,0.008427767579703175,45.80737805366516
+attr_mountain pueblo,0.008424195080083265,217.80805552005768
+pca_25,0.008146082090597681,173.2124587930739
+attr_village,0.007997242078876378,222.63822746276855
+attr_heated pool,0.007976305184745888,145.03419016301632
+"location_La Duquesa, Costa del Sol",0.007939598666557322,265.23926313221455
+pca_4,0.007856532704185945,174.9282446578145
+attr_urbanisation,0.007705295574741441,98.93596282601357
+pca_9,0.007682515183201957,136.13819755613804
+attr_investment,0.0074671601666704114,126.65039575099945
+"location_Manilva, Costa del Sol",0.007343314214906938,174.74424903094769
+pca_0,0.007003077846550493,152.6731198132038
+pca_27,0.006647636811979452,87.87437283247709
+attr_drinkable water utilities,0.006337946712926654,108.4889823794365
+attr_mountain views,0.006325618424056739,19.340328060090542
+attr_street parking,0.006306303318998532,100.94600757956505
+attr_alarm system security,0.006125465483778124,32.44864809513092
+pca_21,0.00606664388448678,86.25230346620083
+attr_telephone utilities,0.005985643244954591,34.30060136318207
+pca_10,0.005677066955376036,112.3921840339899
+attr_ensuite bathroom,0.00560667108053007,23.032880149781704
+attr_country,0.005247767312203587,223.98442704975605
+attr_contemporary,0.005111008193961512,27.487876027822495
+attr_excellent condition,0.005105583305186648,85.65915003418922
+"location_La Quinta, Costa del Sol",0.005095749314940235,90.19589342176914
+"location_Sierra Blanca, Costa del Sol",0.005038837500890664,268.1210663020611
+attr_front line beach complex,0.004973036097808055,80.79901582747698
+pca_16,0.004717844068822062,158.9054855555296
+attr_new construction condition,0.004640606547825287,131.76656326651573
+pca_11,0.0045509262095573865,95.28233696520329
+"location_Alhaurín el Grande, Costa del Sol",0.0044730809606144135,135.67153142392635
+pca_18,0.004349571532169818,106.29724927991629
+"location_Tolox, Costa del Sol",0.004313681562891834,250.75367192178965
+attr_marble flooring,0.004147470580577236,19.650424897670746
+attr_fully furnished furniture,0.004038086647049935,28.623249873518944
+pca_20,0.004024822546958837,112.39618925005198
+attr_garage parking,0.004009709691928695,9.971340082585812
+"location_San Pedro de Alcántara, Costa del Sol",0.0035845968738332664,57.88555394113064
+pca_19,0.003560612346380065,124.36864097416401
+"location_Elviria, Costa del Sol",0.003535894477833513,26.73125220090151
+attr_beach views,0.003415358171623347,27.38166067749262
+attr_close to shops,0.003351068651233466,21.921409875154495
+property_type_Ground Flat,0.003297930031464603,22.86616426706314
+"location_Casares Playa, Costa del Sol",0.003258229355519395,86.48035362362862
+pca_15,0.003256753478337739,100.81339384615421
+attr_close to forest,0.003241743863908663,34.13244853913784
+attr_more than one parking,0.003151293692952254,9.20262098312378
+attr_close to port,0.003053189038921087,35.37385635077953
+pca_24,0.0030301670224949307,69.54014755785465
+"location_Málaga Centro, Costa del Sol",0.002995728480195728,63.41969331353903
+attributes_missing,0.0029888164508414202,32.85722264647484
+pca_26,0.0029837509085353237,83.34900379180908
+attr_south orientation,0.0028038453237126,30.01089283823967
+attr_partially fitted kitchen,0.0027960728043988437,16.19316901266575
+attr_urban views,0.002772509024150204,17.233104914426804
+attr_not furnished furniture,0.002746215985138226,32.84949514269829
+pca_31,0.002712892769207034,74.4614225924015
+property_type_Apartment,0.0026167034800533124,8.924469992518425
+attr_part furnished furniture,0.0025775746756555727,18.052965700626373
+"location_Riviera del Sol, Costa del Sol",0.00246657846489116,25.324361331760883
+attr_bar,0.0022830885945721753,13.819517016410828
+attr_communal pool,0.002241944298039875,33.18501174449921
+attr_distressed,0.0022026062292815813,17.43683585524559
+attr_basement,0.002179234810382366,16.90235486626625
+attr_communal garden,0.0021755335382681895,12.830094024538994
+attr_children`s pool pool,0.002146877066739011,8.847377069294453
+attr_golf,0.0021260965444671906,68.32433269917965
+"location_Coín, Costa del Sol",0.002035563604804584,35.86402950435877
+attr_close to golf,0.001970846892665038,54.75542435050011
+attr_games room,0.0019663497650928953,14.179774060845375
+attr_jacuzzi,0.0018086203330500898,16.115942925214767
+"location_Alhaurín de la Torre, Costa del Sol",0.0017952804559974985,102.62179550528526
+"location_Mijas, Costa del Sol",0.0017441402562841013,33.8496590256691
+attr_wood flooring,0.0017440209278748574,14.290045112371445
+"location_La Cala de Mijas, Costa del Sol",0.0017135172511241028,13.222512975335121
+attr_wifi,0.001711498519662436,13.422363042831421
+attr_not fitted kitchen,0.0016653969476714376,34.28919467329979
+"location_Mijas Golf, Costa del Sol",0.0015834951824565398,29.243225306272507
+interior_area_missing,0.0015366206951770115,59.605196446180344
+attr_fully fitted kitchen,0.001482421127901031,47.6034192442894
+attr_private terrace,0.001459775779696198,18.748645037412643
+attr_central heating climate control,0.0014589803187085853,6.927303001284599
+"location_New Golden Mile, Costa del Sol",0.0014296756661304364,12.816189959645271
+attr_commercial area,0.0014130958977216872,7.639769077301025
+property_type_Semi-detached,0.0013879095075455482,40.919146090745926
+attr_storage room,0.0013518140892570564,30.59209506213665
+attr_covered terrace,0.0013026600894437996,6.7604648768901825
+"location_Estepona, Costa del Sol",0.001252066594682484,20.423882961273193
+attr_sauna,0.0012417274838331484,17.979369342327118
+"location_Málaga, Costa del Sol",0.0012293074232225401,18.478630132973194
+"location_Calahonda, Costa del Sol",0.001189247229465715,5.230428017675877
+attr_fitted wardrobes,0.0011488298965836791,55.41449165344238
+attr_solarium,0.001135088650731678,7.3817238956689835
+"location_Casares, Costa del Sol",0.0011249375486322513,20.666875064373016
+"location_Río Real, Costa del Sol",0.0011036400325473564,14.977370128035545
+attr_close to schools,0.0009179212268407503,21.06322282552719
+attr_domotics,0.0008851102142167759,24.71421992778778
+"location_San Luis de Sabinillas, Costa del Sol",0.0008586658797518391,37.06081806123257
+attr_electric blinds security,0.0008543825982380343,15.001120209693909
+attr_fiber optic,0.0008285229296433931,8.556349992752075
+attr_hot a/c climate control,0.000811334675579505,8.640089958906174
+"location_La Mairena, Costa del Sol",0.000807022004809743,28.520227879285812
+"location_Guadalmina Alta, Costa del Sol",0.0008007981781459627,10.081022948026657
+attr_underground parking,0.0007959618011475732,4.292043000459671
+attr_close to town,0.0007819761796961133,7.481754153966904
+attr_town,0.0007617032349011894,6.971076995134354
+attr_garden views,0.0007566315854576448,15.977503158152103
+"location_El Faro, Costa del Sol",0.0007305900024460829,4.541769690811634
+attr_tennis court,0.0007134896859869286,11.624914973974228
+attr_street views,0.0007120647870587581,10.201979637145996
+attr_lift,0.0007099337458708465,22.1841412037611
+attr_near transport,0.0006999132259437427,6.901851058006287
+attr_utility room,0.000642367890697194,12.422240048646927
+attr_photovoltaic solar panels utilities,0.0005894726863798783,10.169303134083748
+attr_access for people with reduced mobility,0.0005846687615003847,6.983455002307892
+attr_resale,0.0005783439773664305,12.34011597931385
+attr_recently refurbished condition,0.0005734528440450358,32.29703998565674
+attr_south west orientation,0.0005679766396271999,9.606330007314682
+attr_golf views,0.0005664139639346878,21.47222790122032
+attr_off plan,0.0005535776964864823,10.008603036403656
+attr_holiday homes,0.0005442715322805557,6.037157982587814
+attr_paddle tennis,0.0005266203809796706,5.833305045962334
+"location_Los Arqueros, Costa del Sol",0.0005006799061688874,4.051648996770382
+attr_fair condition,0.00048545968463644616,4.7260129153728485
+image_available,0.00047977468738653124,10.267321050167084
+attr_restoration required condition,0.00046873131880164205,4.584641009569168
+"location_Los Flamingos, Costa del Sol",0.00046536175458000717,11.67816536873579
+attr_gated complex security,0.00046053344422948496,8.372441977262497
+"location_Guadalmina Baja, Costa del Sol",0.000452588154750197,6.7833990305662155
+"location_Fuengirola, Costa del Sol",0.0004217729957766348,1.874897986650467
+attr_recently renovated condition,0.00041204305723487614,5.054358929395676
+property_type_Duplex,0.00040601952615320307,2.3376780301332474
+"location_La Cala Golf, Costa del Sol",0.0003720739916173117,11.909946978092194
+attr_double glazing,0.0003486125617538961,9.799800992012024
+attr_west orientation,0.0003362743862425847,0.7494589984416962
+attr_private parking,0.00032324658136180913,13.073170155286789
+property_type_Finca,0.0003208935882563562,29.917990118265152
+attr_pool views,0.00028535140979608355,10.635904043912888
+attr_barbeque,0.000268331797531958,6.6940470933914185
+attr_optional furniture,0.00026072811307913937,2.402679979801178
+attr_north west orientation,0.0002524413088651494,1.6521090120077133
+"location_El Paraiso, Costa del Sol",0.0002367623091719733,1.6657290309667587
+property_type_Detached,0.0002316461773835162,4.020867049694061
+"location_Benalmadena Costa, Costa del Sol",0.00022752279240985658,4.446913063526154
+attr_fireplace climate control,0.00022749252177041565,2.581853985786438
+attr_pre installed a/c climate control,0.0001900622036436032,1.300769954919815
+attr_landscaped garden,0.00018768562870998272,2.0844729840755463
+attr_satellite tv,0.00018212285371058617,1.7248759865760803
+attr_lake views,0.00016955249004486583,1.720329999923706
+attr_easy maintenance garden,0.00015988468965617432,1.6900089979171753
+attr_panoramic views,0.00014779798360098839,4.416410073637962
+attr_open parking,0.00014187417468679555,0.5411320179700851
+attr_guest house,0.00014049980566445487,2.0341289937496185
+"location_Sotogrande, Costa del Sol",0.0001335993297204926,3.2889070212841034
+attr_north east orientation,0.00012903924066110883,2.2897759675979614
+attr_east orientation,0.00012096826379096383,1.4269139766693115
+"location_Atalaya, Costa del Sol",0.00010588110341724041,0.7895419895648956
+"location_Torreblanca, Costa del Sol",9.814767609144178e-05,0.5149532034993172
+property_type_Studio,8.991935112353552e-05,0.6639389917254448
+"location_Cabopino, Costa del Sol",7.120449591954372e-05,0.45826099812984467
+attr_near church,6.887621403227092e-05,0.8859429955482483
+attr_north orientation,6.850635692359015e-05,0.9694759845733643
+"location_Los Boliches, Costa del Sol",6.526639358179286e-05,0.5626671016216278
+attr_renovation required condition,5.696749125002699e-05,1.437421977519989
+attr_covered parking,5.228244854011873e-05,1.1456899642944336
+attr_cold a/c climate control,5.040339629111045e-05,0.7144850194454193
+attr_south east orientation,5.0131972704040075e-05,1.315721035003662
+attr_communal parking,4.1427819758310083e-05,0.8106489777565002
+attr_safe security,4.011860025847022e-05,0.44498300552368164
+attr_guest apartment,3.586550937695162e-05,0.8061519861221313
+attr_gas utilities,2.7719320090320118e-05,0.8114539980888367
+attr_reduced,2.1848796556286688e-05,0.5521240234375
+attr_entry phone security,1.7352613559586183e-05,0.38229700922966003
+property_type_Bungalow,0.0,0.0
+"location_Yunquera, Costa del Sol",0.0,0.0
+"location_Zalea, Costa del Sol",0.0,0.0
+"location_Torrequebrada, Costa del Sol",0.0,0.0
+"location_Sierra Blanquilla, Málaga Ciudad",0.0,0.0
+"location_Torrenueva, Costa del Sol",0.0,0.0
+"location_Torremuelle, Costa del Sol",0.0,0.0
+"location_Torremolinos Centro, Costa del Sol",0.0,0.0
+"location_Villanueva De La Concepcion, Costa del Sol",0.0,0.0
+"location_Valtocado, Costa del Sol",0.0,0.0
+"location_Valle Romano, Costa del Sol",0.0,0.0
+"location_Aloha, Costa del Sol",0.0,0.0
+"location_Villafranco del Guadalhorce, Costa del Sol",0.0,0.0
+"location_Casabermeja, Costa del Sol",0.0,0.0
+"location_Carvajal, Costa del Sol",0.0,0.0
+"location_Carib Playa, Costa del Sol",0.0,0.0
+"location_Carratraca, Costa del Sol",0.0,0.0
+"location_Campo Mijas, Costa del Sol",0.0,0.0
+"location_Campillos, Costa del Sol",0.0,0.0
+"location_Campanillas, Málaga Ciudad",0.0,0.0
+"location_Cancelada, Costa del Sol",0.0,0.0
+"location_Calypso, Costa del Sol",0.0,0.0
+"location_Calanova Golf, Costa del Sol",0.0,0.0
+"location_Benarrabá, Costa del Sol",0.0,0.0
+"location_Torremolinos, Costa del Sol",0.0,0.0
+"location_Torreguadiaro, Costa del Sol",0.0,0.0
+"location_Teba, Costa del Sol",0.0,0.0
+"location_Teatinos, Málaga Ciudad",0.0,0.0
+bathrooms_missing,0.0,0.0
+attr_frontline golf,0.0,0.0
+"location_Benalmadena Pueblo, Costa del Sol",0.0,0.0
+"location_Bajondillo, Costa del Sol",0.0,0.0
+"location_Bel Air, Costa del Sol",0.0,0.0
+"location_Bahía de Marbella, Costa del Sol",0.0,0.0
+"location_Artola, Costa del Sol",0.0,0.0
+"location_Arroyo de la Miel, Costa del Sol",0.0,0.0
+"location_Arriate, Costa del Sol",0.0,0.0
+"location_Ardales, Costa del Sol",0.0,0.0
+"location_Archidona, Costa del Sol",0.0,0.0
+"location_Antequera, Costa del Sol",0.0,0.0
+"location_Altos de los Monteros, Costa del Sol",0.0,0.0
+"location_Alozaina, Costa del Sol",0.0,0.0
+"location_Alora, Costa del Sol",0.0,0.0
+property_type_Cave House,0.0,0.0
+property_type_House,0.0,0.0
+"location_Alaska, Málaga Ciudad",0.0,0.0
+"location_Algatocin, Costa del Sol",0.0,0.0
+"location_Algeciras, Costa del Sol",0.0,0.0
+"location_Alhaurin Golf, Costa del Sol",0.0,0.0
+"location_Almogía, Costa del Sol",0.0,0.0
+"location_Casares Pueblo, Costa del Sol",0.0,0.0
+"location_Centro Histórico, Málaga Ciudad",0.0,0.0
+"location_Cerros del Aguila, Costa del Sol",0.0,0.0
+"location_Churriana, Málaga Ciudad",0.0,0.0
+"location_Ciudad Jardín, Málaga Ciudad",0.0,0.0
+"location_Cortes de la Frontera, Costa del Sol",0.0,0.0
+"location_Cortijo Blanco, Costa del Sol",0.0,0.0
+"location_Cortijo de Maza, Málaga Ciudad",0.0,0.0
+"location_Costabella, Costa del Sol",0.0,0.0
+"location_Costalita, Costa del Sol",0.0,0.0
+"location_Cártama, Costa del Sol",0.0,0.0
+"location_Diana Park, Costa del Sol",0.0,0.0
+"location_Doña Julia, Costa del Sol",0.0,0.0
+"location_Benalmadena, Costa del Sol",0.0,0.0
+"location_Benamara, Costa del Sol",0.0,0.0
+"location_Benaoján, Costa del Sol",0.0,0.0
+"location_Hacienda Las Chapas, Costa del Sol",0.0,0.0
+"location_Hacienda Paredes, Málaga Ciudad",0.0,0.0
+"location_Istán, Costa del Sol",0.0,0.0
+"location_El Burgo, Costa del Sol",0.0,0.0
+"location_Jimera de Líbar, Costa del Sol",0.0,0.0
+"location_Huelin, Málaga Ciudad",0.0,0.0
+"location_Estacion de Cartama, Costa del Sol",0.0,0.0
+"location_El Presidente, Costa del Sol",0.0,0.0
+"location_El Pinillo, Costa del Sol",0.0,0.0
+"location_El Palo, Málaga Ciudad",0.0,0.0
+"location_Casarabonela, Costa del Sol",0.0,0.0
+attr_indoor pool,0.0,0.0
+attr_kitchen-lounge kitchen,0.0,0.0
+attr_forest views,0.0,0.0
+"location_Finca El Pato, Málaga Ciudad",0.0,0.0
+"location_Gaucín, Costa del Sol",0.0,0.0
+"location_Fuente de Piedra, Costa del Sol",0.0,0.0
+"location_Gibralgalia, Costa del Sol",0.0,0.0
+"location_Guadiaro, Costa del Sol",0.0,0.0
+"location_Hacienda del Sol, Costa del Sol",0.0,0.0
+attr_marina,0.0,0.0
+attr_courtyard views,0.0,0.0
+attr_near mosque,0.0,0.0
+"location_La Cala Hills, Costa del Sol",0.0,0.0
+"location_La Alcaidesa, Costa del Sol",0.0,0.0
+"location_Júzcar, Costa del Sol",0.0,0.0
+attr_courtesy bus,0.0,0.0
+"location_Jubrique, Costa del Sol",0.0,0.0
+"location_Lauro Golf, Costa del Sol",0.0,0.0
+"location_Las Chapas, Costa del Sol",0.0,0.0
+"location_Las Lagunas, Costa del Sol",0.0,0.0
+"location_La Zagaleta, Costa del Sol",0.0,0.0
+"location_La Trinidad, Málaga Ciudad",0.0,0.0
+"location_Guaro, Costa del Sol",0.0,0.0
+"location_El Rosario, Costa del Sol",0.0,0.0
+"location_El Olivar, Málaga Ciudad",0.0,0.0
+"location_El Madroñal, Costa del Sol",0.0,0.0
+"location_El Coto, Costa del Sol",0.0,0.0
+"location_El Cortijuelo, Málaga Ciudad",0.0,0.0
+"location_El Chorro, Costa del Sol",0.0,0.0
+"location_El Chaparral, Costa del Sol",0.0,0.0
+"location_El Candado, Málaga Ciudad",0.0,0.0
+"location_El Padron, Costa del Sol",0.0,0.0
+"location_Miraflores, Costa del Sol",0.0,0.0
+"location_La Cala, Costa del Sol",0.0,0.0
+"location_La Campana, Costa del Sol",0.0,0.0
+"location_La Capellania, Costa del Sol",0.0,0.0
+"location_La Colina, Costa del Sol",0.0,0.0
+"location_La Carihuela, Costa del Sol",0.0,0.0
+"location_La Heredia, Costa del Sol",0.0,0.0
+"location_La Línea, Costa del Sol",0.0,0.0
+"location_Las Brisas, Costa del Sol",0.0,0.0
+"location_La Palmilla, Málaga Ciudad",0.0,0.0
+"location_Los Barrios, Costa del Sol",0.0,0.0
+"location_Mijas Costa, Costa del Sol",0.0,0.0
+"location_Malagueta, Málaga Ciudad",0.0,0.0
+"location_Los Pacos, Costa del Sol",0.0,0.0
+"location_Marbesa, Costa del Sol",0.0,0.0
+"location_Martiricos, Málaga Ciudad",0.0,0.0
+"location_Pedregalejo, Málaga Ciudad",0.0,0.0
+"location_Pinares de San Antón, Málaga Ciudad",0.0,0.0
+"location_Paseo Marítimo Oeste, Málaga Ciudad",0.0,0.0
+"location_Parque Clavero, Málaga Ciudad",0.0,0.0
+"location_Málaga Este, Costa del Sol",0.0,0.0
+"location_Montes de Málaga, Málaga Ciudad",0.0,0.0
+"location_Ojén, Costa del Sol",0.0,0.0
+"location_Nagüeles, Costa del Sol",0.0,0.0
+"location_Monte Halcones, Costa del Sol",0.0,0.0
+"location_Los Almendros, Costa del Sol",0.0,0.0
+"location_Los Alamos, Costa del Sol",0.0,0.0
+"location_Pueblo Nuevo de Guadiaro, Costa del Sol",0.0,0.0
+"location_Playamar, Costa del Sol",0.0,0.0
+"location_Pizarra, Costa del Sol",0.0,0.0
+"location_Los Monteros, Costa del Sol",0.0,0.0
+"location_Los Castillejos, Málaga Ciudad",0.0,0.0
+attr_restaurant on site,0.0,0.0
+attr_room for pool pool,0.0,0.0
+attr_solar water heating utilities,0.0,0.0
+attr_staff accommodation,0.0,0.0
+property_type_Sheltered Housing,0.0,0.0
+attr_suburban,0.0,0.0
+"location_Montemar, Costa del Sol",0.0,0.0
+"location_Monda, Costa del Sol",0.0,0.0
+"location_San Diego, Costa del Sol",0.0,0.0
+"location_San Enrique, Costa del Sol",0.0,0.0
+"location_Ronda, Costa del Sol",0.0,0.0
+"location_Selwo, Costa del Sol",0.0,0.0
+"location_San Roque Club, Costa del Sol",0.0,0.0
+"location_San Martín de Tesorillo, Costa del Sol",0.0,0.0
+"location_Santa Clara, Costa del Sol",0.0,0.0
+"location_San Roque, Costa del Sol",0.0,0.0
+"location_Puerto de la Torre, Costa del Sol",0.0,0.0
+bedrooms_missing,0.0,0.0
+"location_Recinto Ferial, Málaga Ciudad",0.0,0.0
+"location_Punta Chullera, Costa del Sol",0.0,0.0
+"location_Reserva de Marbella, Costa del Sol",0.0,0.0
+"location_Puerto de Cabopino, Costa del Sol",0.0,0.0
+attr_port views,0.0,0.0
+attr_port,0.0,0.0
+attr_close to marina,0.0,0.0
+"location_Villanueva del Trabuco, Costa del Sol",0.0,0.0
+"location_Sotogrande Playa, Costa del Sol",0.0,0.0
+"location_Sotogrande Puerto, Costa del Sol",0.0,0.0
+"location_Sotogrande Marina, Costa del Sol",0.0,0.0
+"location_Sotogrande Costa, Costa del Sol",0.0,0.0
+"location_Sotogrande Alto, Costa del Sol",0.0,0.0
+"location_Sierrezuela, Costa del Sol",0.0,0.0

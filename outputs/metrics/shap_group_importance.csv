@@ -1,0 +1,9 @@
+feature_group,feature_count,mean_abs_shap
+Property area,2,0.3789303112632401
+Property attributes,139,0.170660725197891
+Bedrooms and bathrooms,2,0.14900908304362442
+Location,194,0.10770426169763812
+Image features,32,0.09743764987898787
+Property type,14,0.04690045561922665
+Missing indicators,5,0.02441826624447117
+Image availability,1,0.0004797746873865311

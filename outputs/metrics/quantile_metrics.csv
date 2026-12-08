@@ -1,0 +1,2 @@
+target_coverage,actual_coverage,mean_interval_width,median_interval_width,below_interval,above_interval,crossing_rate,lower_pinball_loss,upper_pinball_loss
+80,66.6452442159383,762077.6485688871,322569.23428405984,16.323907455012854,17.030848329048844,0.0,59106.22546506473,123622.06363774659
